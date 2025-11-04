@@ -1,0 +1,57 @@
+{
+"name": "req-f",
+    "schemaVersion": "1.0",
+    "tasks": [
+        {
+            "name": "req-f-a",
+            "flopsAmount": 33750000000.0,
+            "machine": "bus_stop_1355",
+            "parents": []
+        },
+        {
+            "name": "req-f-b",
+            "flopsAmount": 33750000000.0,
+            "machine": "bus_stop_1355",
+            "parents": []
+        },
+        {
+            "name": "req-f-d",
+            "flopsAmount": 33750000000.0,
+            "machine": "bus_stop_1355",
+            "parents": []
+        },
+        {
+            "name": "req-f-e",
+            "flopsAmount": 33750000000.0,
+            "machine": "bus_stop_1355",
+            "parents": []
+        }
+        ,
+        {
+            "name": "req-f-c",
+            "flopsAmount": 33750000000.0,
+            "machine": "bus_stop_1355",
+            "parents": ["req-f-a","req-f-b"]
+        },
+        {
+            "name": "req-f-f",
+            "flopsAmount": 33750000000.0,
+            "machine": "bus_stop_1355",
+            "parents": ["req-f-c","req-f-d","req-f-e"]
+        },
+        {
+            "name": "req-f-g1",
+            "flopsAmount": 33750000000.0,
+            "machine": "metro_station_1463",
+            "parents": ["req-f-f"]
+        }
+    
+    ],
+    "path": [
+        245317973,
+        245317955,
+        245317977,
+        245317981,
+        245318004
+    ]
+}
